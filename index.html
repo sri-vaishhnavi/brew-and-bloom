@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brew & Bloom - Premium coffee, fresh food and beautiful moments.">
+    <title>Brew & Bloom | Premium Café</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="#home" class="logo">
+                Brew<span>&</span>Bloom.
+            </a>
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact" class="nav-button">Visit Us</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content container">
+
+                <div class="hero-text">
+                    <p class="eyebrow">WELCOME TO BREW & BLOOM</p>
+
+                    <h1>
+                        A Perfect Cup.<br>
+                        <span>A Beautiful Moment.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Discover the art of exceptional coffee,
+                        freshly prepared food and unforgettable
+                        moments in every visit.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary">
+                            Explore Menu
+                        </a>
+
+                        <a href="#about" class="btn btn-outline">
+                            Discover More
+                        </a>
+                    </div>
+
+                    <div class="hero-rating">
+                        <span>★★★★★</span>
+                        <p>Crafted with love, served with passion.</p>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000"
+                        alt="Freshly brewed coffee in a cozy cafe">
+                    <div class="image-tag">
+                        <strong>100%</strong>
+                        <span>Freshly Brewed</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Highlights -->
+        <section class="highlights">
+            <div class="container highlight-grid">
+
+                <div class="highlight-item">
+                    <span>☕</span>
+                    <h3>Premium Coffee</h3>
+                    <p>Carefully selected coffee beans.</p>
+                </div>
+
+                <div class="highlight-item">
+                    <span>🥐</span>
+                    <h3>Freshly Baked</h3>
+                    <p>Fresh food made every day.</p>
+                </div>
+
+                <div class="highlight-item">
+                    <span>🌿</span>
+                    <h3>Cozy Ambience</h3>
+                    <p>A perfect place to relax.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section-padding" id="about">
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1000"
+                        alt="Warm and welcoming cafe interior">
+                </div>
+
+                <div class="about-content">
+                    <p class="eyebrow">OUR STORY</p>
+
+                    <h2>
+                        More Than Coffee,<br>
+                        It's an <span>Experience.</span>
+                    </h2>
+
+                    <p>
+                        Brew & Bloom was created with one simple idea:
+                        to bring people together through great coffee
+                        and meaningful moments.
+                    </p>
+
+                    <p>
+                        From carefully sourced coffee beans to
+                        freshly prepared treats, every detail is
+                        designed to make your visit special.
+                    </p>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Know More
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu-section section-padding" id="menu">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">OUR SPECIALITIES</p>
+                    <h2>Explore Our <span>Menu</span></h2>
+                    <p>Made fresh. Served with love.</p>
+                </div>
+
+                <div class="menu-grid">
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800"
+                            alt="Creamy cappuccino coffee">
+
+                        <div class="menu-info">
+                            <div class="menu-title">
+                                <h3>Cappuccino</h3>
+                                <span>₹149</span>
+                            </div>
+                            <p>Rich espresso with smooth steamed milk.</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=800"
+                            alt="Iced coffee in a glass">
+
+                        <div class="menu-info">
+                            <div class="menu-title">
+                                <h3>Iced Latte</h3>
+                                <span>₹169</span>
+                            </div>
+                            <p>Chilled coffee with creamy milk.</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800"
+                            alt="Freshly baked croissant">
+
+                        <div class="menu-info">
+                            <div class="menu-title">
+                                <h3>Butter Croissant</h3>
+                                <span>₹129</span>
+                            </div>
+                            <p>Flaky, buttery and freshly baked.</p>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800"
+                            alt="Chocolate cake dessert">
+
+                        <div class="menu-info">
+                            <div class="menu-title">
+                                <h3>Chocolate Cake</h3>
+                                <span>₹189</span>
+                            </div>
+                            <p>Rich chocolate cake for sweet moments.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="menu-action">
+                    <a href="#contact" class="btn btn-primary">
+                        Visit Our Café
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="features section-padding">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">THE BREW & BLOOM DIFFERENCE</p>
+                    <h2>Why People <span>Love Us</span></h2>
+                </div>
+
+                <div class="feature-grid">
+
+                    <div class="feature-card">
+                        <div class="feature-icon">☕</div>
+                        <h3>Quality Ingredients</h3>
+                        <p>We use carefully selected ingredients for every cup.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">❤️</div>
+                        <h3>Made With Love</h3>
+                        <p>Every drink and dish is prepared with care.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">✨</div>
+                        <h3>Beautiful Ambience</h3>
+                        <p>Enjoy a peaceful space for work and conversations.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="reviews section-padding" id="reviews">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">CUSTOMER LOVE</p>
+                    <h2>What Our Guests <span>Say</span></h2>
+                </div>
+
+                <div class="review-grid">
+
+                    <article class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "Amazing coffee and a beautiful atmosphere.
+                            Definitely my favourite place to relax!"
+                        </p>
+                        <h3>Sarah M.</h3>
+                        <span>Happy Customer</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "The cappuccino is wonderful and the service
+                            is always friendly. Highly recommended!"
+                        </p>
+                        <h3>Arun K.</h3>
+                        <span>Happy Customer</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>
+                            "A cozy little place with delicious food.
+                            Perfect for catching up with friends."
+                        </p>
+                        <h3>Priya R.</h3>
+                        <span>Happy Customer</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding" id="contact">
+            <div class="container contact-box">
+
+                <p class="eyebrow">COME SAY HELLO</p>
+
+                <h2>Your Next Favourite <span>Coffee Spot.</span></h2>
+
+                <p>
+                    Great coffee, good conversations and beautiful
+                    moments are waiting for you.
+                </p>
+
+                <div class="contact-details">
+                    <p>📍 Coimbatore, Tamil Nadu, India</p>
+                    <p>🕒 Monday – Sunday | 9 AM – 9 PM</p>
+                    <p>✉ hello@brewandbloom.com</p>
+                </div>
+
+                <a href="mailto:hello@brewandbloom.com"
+                   class="btn btn-primary">
+                    Get In Touch
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="#home" class="logo footer-logo">
+                Brew<span>&</span>Bloom.
+            </a>
+
+            <p>Crafting moments, one cup at a time.</p>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 Brew & Bloom. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
